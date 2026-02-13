@@ -20,7 +20,7 @@ body > * {
 }
 
 .nav {
-    border: 1px solid red;
+    /* border: 1px solid red; */
     display: flex;
     flex-basis: 100%;
     position: sticky;
@@ -41,6 +41,7 @@ body > * {
 .nav div a {
     color: white;
     text-decoration: none;
+    border: 1px solid white;
 }
 
 .nav .brand a {
