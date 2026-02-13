@@ -1,0 +1,3659 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg2"
+   width="2560"
+   height="1440"
+   viewBox="0 0 2560 1440"
+   sodipodi:docname="geo-back.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath20">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path18" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath36">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path34" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath52">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path50" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath68">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path66" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath84">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path82" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath100">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path98" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath114">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path112" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath130">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path128" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath146">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path144" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath160">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path158" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath174">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path172" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath190">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path188" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath206">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path204" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath222">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path220" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath238">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path236" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath254">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path252" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath270">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path268" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath286">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path284" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath302">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path300" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath318">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path316" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath334">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path332" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath350">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path348" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath366">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path364" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath382">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path380" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath398">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path396" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath414">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path412" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath430">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path428" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath446">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path444" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath462">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path460" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath478">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path476" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath494">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path492" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath510">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path508" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath526">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path524" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath542">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path540" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath574">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path572" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath590">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path588" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath606">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path604" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath622">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path620" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath638">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path636" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath662">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path660" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath678">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path676" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath702">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path700" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath718">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path716" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath742">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path740" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath758">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path756" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath774">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path772" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath806">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path804" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath838">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path836" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath862">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path860" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath878">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path876" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath894">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path892" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath918">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path916" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath934">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path932" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath974">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path972" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath990">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path988" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1006">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1004" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1022">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1020" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1038">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1036" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1062">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1060" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1086">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1084" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1102">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1100" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1118">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1116" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1134">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1132" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1166">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1164" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1190">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1188" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1206">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1204" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1222">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1220" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1238">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1236" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1286">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1284" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1310">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1308" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1334">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1332" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1350">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1348" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1366">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1364" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1414">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1412" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1430">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1428" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1446">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1444" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1518">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1516" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1558">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1556" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1574">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1572" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1590">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1588" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1606">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1604" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1622">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1620" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1638">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1636" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1654">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1652" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1670">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1668" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1686">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1684" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1702">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1700" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1718">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1716" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1734">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1732" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1750">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1748" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1766">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1764" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1782">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1780" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1798">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1796" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1814">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1812" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1830">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1828" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1846">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1844" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1862">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1860" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1878">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1876" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1894">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1892" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1910">
+      <path
+         d="M 0,1080 H 1920 V 0 H 0 Z"
+         id="path1908" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.56944444"
+     inkscape:cx="1280.1951"
+     inkscape:cy="579.5122"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g10">
+    <inkscape:page
+       x="0"
+       y="0"
+       id="page8"
+       width="2560"
+       height="1440" />
+  </sodipodi:namedview>
+  <g
+     id="g10"
+     inkscape:groupmode="layer"
+     inkscape:label="Page 1"
+     transform="matrix(1.3333333,0,0,-1.3333333,0,1440)">
+    <path
+       d="M 0,0 V 86 Z"
+       style="fill:#071042;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path12" />
+    <g
+       id="g14">
+      <g
+         id="g16"
+         clip-path="url(#clipPath20)">
+        <g
+           id="g22"
+           transform="translate(0,86)">
+          <path
+             d="M 0,0 V -86 Z"
+             style="fill:none;stroke:#071042;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path24" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g26"
+       transform="translate(0,782.0001)">
+      <path
+         d="M 0,0 45,63 0,100 Z"
+         style="fill:#4d537e;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path28" />
+    </g>
+    <g
+       id="g30">
+      <g
+         id="g32"
+         clip-path="url(#clipPath36)">
+        <g
+           id="g38"
+           transform="translate(0,882)">
+          <path
+             d="m 0,0 v -100 l 45,63 z"
+             style="fill:none;stroke:#4d537e;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path40" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g42"
+       transform="translate(0,1080)">
+      <path
+         d="M 0,0 V -99 Z"
+         style="fill:#242c62;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path44" />
+    </g>
+    <g
+       id="g46">
+      <g
+         id="g48"
+         clip-path="url(#clipPath52)">
+        <g
+           id="g54"
+           transform="translate(0,981)">
+          <path
+             d="M 0,0 V 99 Z"
+             style="fill:none;stroke:#242c62;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path56" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g58"
+       transform="translate(0,1080)">
+      <path
+         d="M 0,0 45,-235 99,0 Z"
+         style="fill:#585c8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path60" />
+    </g>
+    <g
+       id="g62">
+      <g
+         id="g64"
+         clip-path="url(#clipPath68)">
+        <g
+           id="g70"
+           transform="translate(0,1080)">
+          <path
+             d="M 0,0 45,-235 99,0 Z"
+             style="fill:none;stroke:#585c8a;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path72" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g74"
+       transform="translate(0,1080)">
+      <path
+         d="M 0,0 V -99 L 99,0 Z"
+         style="fill:#1e265e;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path76" />
+    </g>
+    <g
+       id="g78">
+      <g
+         id="g80"
+         clip-path="url(#clipPath84)">
+        <g
+           id="g86"
+           transform="translate(0,1080)">
+          <path
+             d="M 0,0 V -99 L 99,0 Z"
+             style="fill:none;stroke:#1e265e;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path88" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g90"
+       transform="translate(0,1080)">
+      <path
+         d="M 0,0 45,-235 99,0 Z"
+         style="fill:#585c8a;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path92" />
+    </g>
+    <g
+       id="g94">
+      <g
+         id="g96"
+         clip-path="url(#clipPath100)">
+        <g
+           id="g102"
+           transform="translate(45,845)">
+          <path
+             d="M 0,0 -45,235 H 54 Z"
+             style="fill:none;stroke:#585c8a;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path104" />
+        </g>
+      </g>
+    </g>
+    <path
+       d="M 0,0 H 99 L 0,86 Z"
+       style="fill:#060f43;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path106" />
+    <g
+       id="g108">
+      <g
+         id="g110"
+         clip-path="url(#clipPath114)">
+        <g
+           id="g116"
+           transform="translate(0,86)">
+          <path
+             d="M 0,0 V -86 H 99 Z"
+             style="fill:none;stroke:#060f43;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path118" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g120"
+       transform="translate(0,1080)">
+      <path
+         d="M 0,0 45,-235 Z"
+         style="fill:#5b5f8b;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path122" />
+    </g>
+    <g
+       id="g124">
+      <g
+         id="g126"
+         clip-path="url(#clipPath130)">
+        <g
+           id="g132"
+           transform="translate(0,1080)">
+          <path
+             d="M 0,0 V 0 L 45,-235 Z"
+             style="fill:none;stroke:#5b5f8b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path134" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g136"
+       transform="translate(0,882)">
+      <path
+         d="M 0,0 45,-37 0,99 Z"
+         style="fill:#7e80a7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path138" />
+    </g>
+    <g
+       id="g140">
+      <g
+         id="g142"
+         clip-path="url(#clipPath146)">
+        <g
+           id="g148"
+           transform="translate(0,981)">
+          <path
+             d="m 0,0 v -99 l 45,-37 z"
+             style="fill:none;stroke:#7e80a7;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path150" />
+        </g>
+      </g>
+    </g>
+    <path
+       d="M 0,0 V 384 Z"
+       style="fill:#030e33;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="path152" />
+    <g
+       id="g154">
+      <g
+         id="g156"
+         clip-path="url(#clipPath160)">
+        <path
+           d="M 0,0 V 0 384 Z"
+           style="fill:none;stroke:#030e33;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="path162" />
+      </g>
+    </g>
+    <g
+       id="g164"
+       transform="translate(99,1080)">
+      <path
+         d="M 0,0 -54,-235 99,0 Z"
+         style="fill:#373f75;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path166" />
+    </g>
+    <g
+       id="g168">
+      <g
+         id="g170"
+         clip-path="url(#clipPath174)">
+        <g
+           id="g176"
+           transform="translate(99,1080)">
+          <path
+             d="M 0,0 -54,-235 99,0 Z"
+             style="fill:none;stroke:#373f75;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path178" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g180"
+       transform="translate(99,1080)">
+      <path
+         d="M -99,-99 -54,-235 0,0 Z"
+         style="fill:#676993;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path182" />
+    </g>
+    <g
+       id="g184">
+      <g
+         id="g186"
+         clip-path="url(#clipPath190)">
+        <g
+           id="g192"
+           transform="translate(0,981)">
+          <path
+             d="M 0,0 45,-136 99,99 Z"
+             style="fill:none;stroke:#676993;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path194" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g196"
+       transform="translate(0,86.0004)">
+      <path
+         d="M 0,0 99,-86 0,99 Z"
+         style="fill:#050f39;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path198" />
+    </g>
+    <g
+       id="g200">
+      <g
+         id="g202"
+         clip-path="url(#clipPath206)">
+        <g
+           id="g208"
+           transform="translate(0,185)">
+          <path
+             d="m 0,0 v -99 l 99,-86 z"
+             style="fill:none;stroke:#050f39;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path210" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g212"
+       transform="translate(0,782.0001)">
+      <path
+         d="M 0,0 V -99 L 45,63 Z"
+         style="fill:#030b39;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path214" />
+    </g>
+    <g
+       id="g216">
+      <g
+         id="g218"
+         clip-path="url(#clipPath222)">
+        <g
+           id="g224"
+           transform="translate(0,782)">
+          <path
+             d="M 0,0 V -99 L 45,63 Z"
+             style="fill:none;stroke:#030b39;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path226" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g228"
+       transform="translate(99)">
+      <path
+         d="M 0,0 H 99 L -99,185 Z"
+         style="fill:#060d40;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path230" />
+    </g>
+    <g
+       id="g232">
+      <g
+         id="g234"
+         clip-path="url(#clipPath238)">
+        <g
+           id="g240"
+           transform="translate(0,185)">
+          <path
+             d="m 0,0 99,-185 h 99 z"
+             style="fill:none;stroke:#060d40;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path242" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g244"
+       transform="translate(198,1080)">
+      <path
+         d="M 0,0 -153,-235 100,0 Z"
+         style="fill:#202967;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path246" />
+    </g>
+    <g
+       id="g248">
+      <g
+         id="g250"
+         clip-path="url(#clipPath254)">
+        <g
+           id="g256"
+           transform="translate(198,1080)">
+          <path
+             d="M 0,0 -153,-235 100,0 Z"
+             style="fill:none;stroke:#202967;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path258" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g260"
+       transform="translate(0,185.0004)">
+      <path
+         d="M 0,0 198,-185 0,100 Z"
+         style="fill:#040e31;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path262" />
+    </g>
+    <g
+       id="g264">
+      <g
+         id="g266"
+         clip-path="url(#clipPath270)">
+        <g
+           id="g272"
+           transform="translate(0,285)">
+          <path
+             d="M 0,0 V -100 L 198,-285 Z"
+             style="fill:none;stroke:#040e31;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path274" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g276"
+       transform="translate(198)">
+      <path
+         d="M 0,0 H 100 L -198,285 Z"
+         style="fill:#050d3b;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path278" />
+    </g>
+    <g
+       id="g280">
+      <g
+         id="g282"
+         clip-path="url(#clipPath286)">
+        <g
+           id="g288"
+           transform="translate(0,285)">
+          <path
+             d="M 0,0 198,-285 H 298 Z"
+             style="fill:none;stroke:#050d3b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path290" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g292"
+       transform="translate(297.9999,1080)">
+      <path
+         d="M 0,0 -253,-235 99,0 Z"
+         style="fill:#0d175d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path294" />
+    </g>
+    <g
+       id="g296">
+      <g
+         id="g298"
+         clip-path="url(#clipPath302)">
+        <g
+           id="g304"
+           transform="translate(298,1080)">
+          <path
+             d="M 0,0 -253,-235 99,0 Z"
+             style="fill:none;stroke:#0d175d;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path306" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g308"
+       transform="translate(0,285.0003)">
+      <path
+         d="M 0,0 298,-285 0,99 Z"
+         style="fill:#030d2d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path310" />
+    </g>
+    <g
+       id="g312">
+      <g
+         id="g314"
+         clip-path="url(#clipPath318)">
+        <g
+           id="g320"
+           transform="translate(0,384)">
+          <path
+             d="M 0,0 V -99 L 298,-384 Z"
+             style="fill:none;stroke:#030d2d;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path322" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g324"
+       transform="translate(297.9999)">
+      <path
+         d="M 0,0 H 99 L -298,384 Z"
+         style="fill:#040c39;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path326" />
+    </g>
+    <g
+       id="g328">
+      <g
+         id="g330"
+         clip-path="url(#clipPath334)">
+        <g
+           id="g336"
+           transform="translate(0,384)">
+          <path
+             d="m 0,0 298,-384 h 99 z"
+             style="fill:none;stroke:#040c39;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path338" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g340"
+       transform="translate(595.9998)">
+      <path
+         d="M 0,0 109,40 99,90 Z"
+         style="fill:#0b32ac;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path342" />
+    </g>
+    <g
+       id="g344">
+      <g
+         id="g346"
+         clip-path="url(#clipPath350)">
+        <g
+           id="g352"
+           transform="translate(695,90)">
+          <path
+             d="M 0,0 -99,-90 10,-50 Z"
+             style="fill:none;stroke:#0b32ac;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path354" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g356"
+       transform="translate(595.9998)">
+      <path
+         d="m 0,0 h 100 l 9,40 z"
+         style="fill:#0d34ac;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path358" />
+    </g>
+    <g
+       id="g360">
+      <g
+         id="g362"
+         clip-path="url(#clipPath366)">
+        <g
+           id="g368"
+           transform="translate(596)">
+          <path
+             d="m 0,0 h 100 l 9,40 z"
+             style="fill:none;stroke:#0d34ac;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path370" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g372"
+       transform="translate(496.9998)">
+      <path
+         d="m 0,0 h 99 l 99,90 z"
+         style="fill:#0b289f;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path374" />
+    </g>
+    <g
+       id="g376">
+      <g
+         id="g378"
+         clip-path="url(#clipPath382)">
+        <g
+           id="g384"
+           transform="translate(497)">
+          <path
+             d="m 0,0 h 99 l 99,90 z"
+             style="fill:none;stroke:#0b289f;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path386" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g388"
+       transform="translate(695.9997)">
+      <path
+         d="M 0,0 H 99 L 9,40 Z"
+         style="fill:#0c47c2;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path390" />
+    </g>
+    <g
+       id="g392">
+      <g
+         id="g394"
+         clip-path="url(#clipPath398)">
+        <g
+           id="g400"
+           transform="translate(705,40)">
+          <path
+             d="M 0,0 -9,-40 H 90 Z"
+             style="fill:none;stroke:#0c47c2;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path402" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g404"
+       transform="translate(704.9997,39.9996)">
+      <path
+         d="M 0,0 90,-40 -10,50 Z"
+         style="fill:#0d48c3;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path406" />
+    </g>
+    <g
+       id="g408">
+      <g
+         id="g410"
+         clip-path="url(#clipPath414)">
+        <g
+           id="g416"
+           transform="translate(695,90)">
+          <path
+             d="m 0,0 10,-50 90,-40 z"
+             style="fill:none;stroke:#0d48c3;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path418" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g420"
+       transform="translate(694.9998,90)">
+      <path
+         d="M 0,0 100,-90 90,85 Z"
+         style="fill:#0d50cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path422" />
+    </g>
+    <g
+       id="g424">
+      <g
+         id="g426"
+         clip-path="url(#clipPath430)">
+        <g
+           id="g432"
+           transform="translate(785,175)">
+          <path
+             d="M 0,0 -90,-85 10,-175 Z"
+             style="fill:none;stroke:#0d50cc;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path434" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g436"
+       transform="translate(694.9998,90)">
+      <path
+         d="M 0,0 90,85 -695,394 Z"
+         style="fill:#040d3d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path438" />
+    </g>
+    <g
+       id="g440">
+      <g
+         id="g442"
+         clip-path="url(#clipPath446)">
+        <g
+           id="g448"
+           transform="translate(0,484)">
+          <path
+             d="m 0,0 695,-394 90,85 z"
+             style="fill:none;stroke:#040d3d;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path450" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g452"
+       transform="translate(396.9999)">
+      <path
+         d="M 0,0 H 100 L 298,90 Z"
+         style="fill:#0a1a76;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path454" />
+    </g>
+    <g
+       id="g456">
+      <g
+         id="g458"
+         clip-path="url(#clipPath462)">
+        <g
+           id="g464"
+           transform="translate(397)">
+          <path
+             d="M 0,0 H 100 L 298,90 Z"
+             style="fill:none;stroke:#0a1a76;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path466" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g468"
+       transform="translate(0,384.0003)">
+      <path
+         d="M 0,0 695,-294 0,100 Z"
+         style="fill:#03092a;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path470" />
+    </g>
+    <g
+       id="g472">
+      <g
+         id="g474"
+         clip-path="url(#clipPath478)">
+        <g
+           id="g480"
+           transform="translate(0,484)">
+          <path
+             d="M 0,0 V -100 L 695,-394 Z"
+             style="fill:none;stroke:#03092a;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path482" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g484"
+       transform="translate(396.9999)">
+      <path
+         d="M 0,0 298,90 -397,384 Z"
+         style="fill:#050e42;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path486" />
+    </g>
+    <g
+       id="g488">
+      <g
+         id="g490"
+         clip-path="url(#clipPath494)">
+        <g
+           id="g496"
+           transform="translate(0,384)">
+          <path
+             d="m 0,0 397,-384 298,90 z"
+             style="fill:none;stroke:#050e42;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path498" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g500"
+       transform="translate(396.9999,1080)">
+      <path
+         d="M -352,-235 -397,-397 0,0 Z"
+         style="fill:#1e2354;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path502" />
+    </g>
+    <g
+       id="g504">
+      <g
+         id="g506"
+         clip-path="url(#clipPath510)">
+        <g
+           id="g512"
+           transform="translate(45,845)">
+          <path
+             d="M 0,0 -45,-162 352,235 Z"
+             style="fill:none;stroke:#1e2354;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path514" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g516"
+       transform="translate(496.9998,1080)">
+      <path
+         d="M -497,-397 V -497 L 0,0 Z"
+         style="fill:#02092e;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path518" />
+    </g>
+    <g
+       id="g520">
+      <g
+         id="g522"
+         clip-path="url(#clipPath526)">
+        <g
+           id="g528"
+           transform="translate(0,683)">
+          <path
+             d="M 0,0 V -100 L 497,397 Z"
+             style="fill:none;stroke:#02092e;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path530" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g532"
+       transform="translate(396.9999,1080)">
+      <path
+         d="M 0,0 -397,-397 100,0 Z"
+         style="fill:#091250;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path534" />
+    </g>
+    <g
+       id="g536">
+      <g
+         id="g538"
+         clip-path="url(#clipPath542)">
+        <g
+           id="g544"
+           transform="translate(397,1080)">
+          <path
+             d="M 0,0 -397,-397 100,0 Z"
+             style="fill:none;stroke:#091250;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path546" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g548"
+       transform="translate(890,230)">
+      <path
+         d="M 0,0 -105,-55 10,-45 Z"
+         style="fill:#0f60de;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path550" />
+    </g>
+    <g
+       id="g552"
+       transform="translate(890,230)">
+      <path
+         d="M 0,0 -105,-55 10,-45 Z"
+         style="fill:none;stroke:#0f60de;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path554" />
+    </g>
+    <g
+       id="g556"
+       transform="translate(890,230)">
+      <path
+         d="m 0,0 10,-45 45,15 z"
+         style="fill:#0f61df;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path558" />
+    </g>
+    <g
+       id="g560"
+       transform="translate(890,230)">
+      <path
+         d="m 0,0 10,-45 45,15 z"
+         style="fill:none;stroke:#0f61df;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path562" />
+    </g>
+    <g
+       id="g564"
+       transform="translate(784.9998,174.9996)">
+      <path
+         d="m 0,0 110,-175 5,185.001 z"
+         style="fill:#0f5fdf;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path566" />
+    </g>
+    <g
+       id="g568">
+      <g
+         id="g570"
+         clip-path="url(#clipPath574)">
+        <g
+           id="g576"
+           transform="translate(785,175)">
+          <path
+             d="m 0,0 110,-175 5,185 z"
+             style="fill:none;stroke:#0f5fdf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path578" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g580"
+       transform="translate(794.9997)">
+      <path
+         d="M 0,0 H 100 L -10,175 Z"
+         style="fill:#0e5cd9;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path582" />
+    </g>
+    <g
+       id="g584">
+      <g
+         id="g586"
+         clip-path="url(#clipPath590)">
+        <g
+           id="g592"
+           transform="translate(785,175)">
+          <path
+             d="M 0,0 10,-175 H 110 Z"
+             style="fill:none;stroke:#0e5cd9;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path594" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g596"
+       transform="translate(0,484.0002)">
+      <path
+         d="M 0,0 785,-309.001 0,99 Z"
+         style="fill:#020419;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path598" />
+    </g>
+    <g
+       id="g600">
+      <g
+         id="g602"
+         clip-path="url(#clipPath606)">
+        <g
+           id="g608"
+           transform="translate(0,583)">
+          <path
+             d="M 0,0 V -99 L 785,-408 Z"
+             style="fill:none;stroke:#020419;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path610" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g612"
+       transform="translate(894.9996)">
+      <path
+         d="M 0,0 95,95 5,185 Z"
+         style="fill:#1067e1;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path614" />
+    </g>
+    <g
+       id="g616">
+      <g
+         id="g618"
+         clip-path="url(#clipPath622)">
+        <g
+           id="g624"
+           transform="translate(900,185)">
+          <path
+             d="m 0,0 -5,-185 95,95 z"
+             style="fill:none;stroke:#1067e1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path626" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g628"
+       transform="translate(894.9996)">
+      <path
+         d="M 0,0 H 99 L 95,95 Z"
+         style="fill:#1063d4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path630" />
+    </g>
+    <g
+       id="g632">
+      <g
+         id="g634"
+         clip-path="url(#clipPath638)">
+        <g
+           id="g640"
+           transform="translate(990,95)">
+          <path
+             d="M 0,0 -95,-95 H 4 Z"
+             style="fill:none;stroke:#1063d4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path642" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g644"
+       transform="translate(945,200)">
+      <path
+         d="m 0,0 -45,-15 90,-90 z"
+         style="fill:#1066e4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path646" />
+    </g>
+    <g
+       id="g648"
+       transform="translate(945,200)">
+      <path
+         d="m 0,0 -45,-15 90,-90 z"
+         style="fill:none;stroke:#1066e4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path650" />
+    </g>
+    <g
+       id="g652"
+       transform="translate(496.9998,1080)">
+      <path
+         d="M 0,0 288,-905 99,0 Z"
+         style="fill:#030723;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path654" />
+    </g>
+    <g
+       id="g656">
+      <g
+         id="g658"
+         clip-path="url(#clipPath662)">
+        <g
+           id="g664"
+           transform="translate(596,1080)">
+          <path
+             d="M 0,0 H -99 L 189,-905 Z"
+             style="fill:none;stroke:#030723;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path666" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g668"
+       transform="translate(496.9998,1080)">
+      <path
+         d="M 0,0 -497,-497 288,-905 Z"
+         style="fill:#010519;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path670" />
+    </g>
+    <g
+       id="g672">
+      <g
+         id="g674"
+         clip-path="url(#clipPath678)">
+        <g
+           id="g680"
+           transform="translate(497,1080)">
+          <path
+             d="M 0,0 -497,-497 288,-905 Z"
+             style="fill:none;stroke:#010519;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path682" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g684"
+       transform="translate(890,230)">
+      <path
+         d="m 0,0 55,-30 95,55 z"
+         style="fill:#0f6be3;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path686" />
+    </g>
+    <g
+       id="g688"
+       transform="translate(890,230)">
+      <path
+         d="m 0,0 55,-30 95,55 z"
+         style="fill:none;stroke:#0f6be3;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path690" />
+    </g>
+    <g
+       id="g692"
+       transform="translate(595.9998,1080)">
+      <path
+         d="m 0,0 189,-905 105,55 z"
+         style="fill:#040a2d;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path694" />
+    </g>
+    <g
+       id="g696">
+      <g
+         id="g698"
+         clip-path="url(#clipPath702)">
+        <g
+           id="g704"
+           transform="translate(596,1080)">
+          <path
+             d="m 0,0 189,-905 105,55 z"
+             style="fill:none;stroke:#040a2d;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path706" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g708"
+       transform="translate(993.9996)">
+      <path
+         d="M 0,0 H 99 L -4,95 Z"
+         style="fill:#0d5ecb;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path710" />
+    </g>
+    <g
+       id="g712">
+      <g
+         id="g714"
+         clip-path="url(#clipPath718)">
+        <g
+           id="g720"
+           transform="translate(990,95)">
+          <path
+             d="m 0,0 4,-95 h 99 z"
+             style="fill:none;stroke:#0d5ecb;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path722" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g724"
+       transform="translate(945,200)">
+      <path
+         d="M 0,0 45,-105 95,55 Z"
+         style="fill:#1377e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path726" />
+    </g>
+    <g
+       id="g728"
+       transform="translate(945,200)">
+      <path
+         d="M 0,0 45,-105 95,55 Z"
+         style="fill:none;stroke:#1377e8;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path730" />
+    </g>
+    <g
+       id="g732"
+       transform="translate(695.9997,1080)">
+      <path
+         d="M 0,0 194,-850 99,0 Z"
+         style="fill:#060929;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path734" />
+    </g>
+    <g
+       id="g736">
+      <g
+         id="g738"
+         clip-path="url(#clipPath742)">
+        <g
+           id="g744"
+           transform="translate(795,1080)">
+          <path
+             d="M 0,0 H -99 L 95,-850 Z"
+             style="fill:none;stroke:#060929;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path746" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g748"
+       transform="translate(595.9998,1080)">
+      <path
+         d="M 0,0 294,-850 100,0 Z"
+         style="fill:#040727;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path750" />
+    </g>
+    <g
+       id="g752">
+      <g
+         id="g754"
+         clip-path="url(#clipPath758)">
+        <g
+           id="g760"
+           transform="translate(696,1080)">
+          <path
+             d="M 0,0 H -100 L 194,-850 Z"
+             style="fill:none;stroke:#040727;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path762" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g764"
+       transform="translate(1092.9995)">
+      <path
+         d="m 0,0 h 100.001 l 2,40 z"
+         style="fill:#1f5cca;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path766" />
+    </g>
+    <g
+       id="g768">
+      <g
+         id="g770"
+         clip-path="url(#clipPath774)">
+        <g
+           id="g776"
+           transform="translate(1093)">
+          <path
+             d="m 0,0 h 100 l 2,40 z"
+             style="fill:none;stroke:#1f5cca;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path778" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g780"
+       transform="translate(890,230)">
+      <path
+         d="M 0,0 150,25 330,210 Z"
+         style="fill:#1160d6;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path782" />
+    </g>
+    <g
+       id="g784"
+       transform="translate(890,230)">
+      <path
+         d="M 0,0 150,25 330,210 Z"
+         style="fill:none;stroke:#1160d6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path786" />
+    </g>
+    <g
+       id="g788"
+       transform="translate(1040,255)">
+      <path
+         d="m 0,0 -50,-160 205,-55 z"
+         style="fill:#1c86e5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path790" />
+    </g>
+    <g
+       id="g792"
+       transform="translate(1040,255)">
+      <path
+         d="m 0,0 -50,-160 205,-55 z"
+         style="fill:none;stroke:#1c86e5;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path794" />
+    </g>
+    <g
+       id="g796"
+       transform="translate(1092.9995)">
+      <path
+         d="M 0,0 102.001,40 -103,95 Z"
+         style="fill:#226dd2;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path798" />
+    </g>
+    <g
+       id="g800">
+      <g
+         id="g802"
+         clip-path="url(#clipPath806)">
+        <g
+           id="g808"
+           transform="translate(990,95)">
+          <path
+             d="m 0,0 103,-95 102,40 z"
+             style="fill:none;stroke:#226dd2;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path810" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g812"
+       transform="translate(1040,255)">
+      <path
+         d="m 0,0 155,-215 65,185 z"
+         style="fill:#61b2ee;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path814" />
+    </g>
+    <g
+       id="g816"
+       transform="translate(1040,255)">
+      <path
+         d="m 0,0 155,-215 65,185 z"
+         style="fill:none;stroke:#61b2ee;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path818" />
+    </g>
+    <g
+       id="g820"
+       transform="translate(1255,250)">
+      <path
+         d="M 0,0 -215,5 5,-25 Z"
+         style="fill:#32aef2;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path822" />
+    </g>
+    <g
+       id="g824"
+       transform="translate(1255,250)">
+      <path
+         d="M 0,0 -215,5 5,-25 Z"
+         style="fill:none;stroke:#32aef2;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path826" />
+    </g>
+    <g
+       id="g828"
+       transform="translate(1195.0001,39.9996)">
+      <path
+         d="M 0,0 -2,-40 65,15 Z"
+         style="fill:#1a51be;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path830" />
+    </g>
+    <g
+       id="g832">
+      <g
+         id="g834"
+         clip-path="url(#clipPath838)">
+        <g
+           id="g840"
+           transform="translate(1195,40)">
+          <path
+             d="M 0,0 -2,-40 65,15 Z"
+             style="fill:none;stroke:#1a51be;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path842" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g844"
+       transform="translate(1220,440)">
+      <path
+         d="m 0,0 -180,-185 215,-5 z"
+         style="fill:#1493f1;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path846" />
+    </g>
+    <g
+       id="g848"
+       transform="translate(1220,440)">
+      <path
+         d="m 0,0 -180,-185 215,-5 z"
+         style="fill:none;stroke:#1493f1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path850" />
+    </g>
+    <g
+       id="g852"
+       transform="translate(894.9996,1080)">
+      <path
+         d="m 0,0 -5,-850 330.001,210 z"
+         style="fill:#030d37;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path854" />
+    </g>
+    <g
+       id="g856">
+      <g
+         id="g858"
+         clip-path="url(#clipPath862)">
+        <g
+           id="g864"
+           transform="translate(895,1080)">
+          <path
+             d="m 0,0 -5,-850 330,210 z"
+             style="fill:none;stroke:#030d37;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path866" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g868"
+       transform="translate(794.9997,1080)">
+      <path
+         d="M 0,0 95,-850 100,0 Z"
+         style="fill:#030b2b;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path870" />
+    </g>
+    <g
+       id="g872">
+      <g
+         id="g874"
+         clip-path="url(#clipPath878)">
+        <g
+           id="g880"
+           transform="translate(795,1080)">
+          <path
+             d="M 0,0 95,-850 100,0 Z"
+             style="fill:none;stroke:#030b2b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path882" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g884"
+       transform="translate(1193.0004)">
+      <path
+         d="M 0,0 H 99 L 67,55 Z"
+         style="fill:#2658c0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path886" />
+    </g>
+    <g
+       id="g888">
+      <g
+         id="g890"
+         clip-path="url(#clipPath894)">
+        <g
+           id="g896"
+           transform="translate(1260,55)">
+          <path
+             d="M 0,0 -67,-55 H 32 Z"
+             style="fill:none;stroke:#2658c0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path898" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g900"
+       transform="translate(1195,40)">
+      <path
+         d="M 0,0 65,15 V 185 Z"
+         style="fill:#6b9bde;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path902" />
+    </g>
+    <g
+       id="g904"
+       transform="translate(1195,40)">
+      <path
+         d="M 0,0 65,15 V 185 Z"
+         style="fill:none;stroke:#6b9bde;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path906" />
+    </g>
+    <g
+       id="g908"
+       transform="translate(993.9996,1080)">
+      <path
+         d="M 0,0 226.001,-640 99,0 Z"
+         style="fill:#041868;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path910" />
+    </g>
+    <g
+       id="g912">
+      <g
+         id="g914"
+         clip-path="url(#clipPath918)">
+        <g
+           id="g920"
+           transform="translate(1093,1080)">
+          <path
+             d="M 0,0 H -99 L 127,-640 Z"
+             style="fill:none;stroke:#041868;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path922" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g924"
+       transform="translate(894.9996,1080)">
+      <path
+         d="M 0,0 325.001,-640 99,0 Z"
+         style="fill:#04155e;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path926" />
+    </g>
+    <g
+       id="g928">
+      <g
+         id="g930"
+         clip-path="url(#clipPath934)">
+        <g
+           id="g936"
+           transform="translate(994,1080)">
+          <path
+             d="M 0,0 H -99 L 226,-640 Z"
+             style="fill:none;stroke:#04155e;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path938" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g940"
+       transform="translate(1220,440)">
+      <path
+         d="M 0,0 35,-190 180,-80 Z"
+         style="fill:#1c9bef;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path942" />
+    </g>
+    <g
+       id="g944"
+       transform="translate(1220,440)">
+      <path
+         d="M 0,0 35,-190 180,-80 Z"
+         style="fill:none;stroke:#1c9bef;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path946" />
+    </g>
+    <g
+       id="g948"
+       transform="translate(1220,440)">
+      <path
+         d="m 0,0 180,-80 20,55 z"
+         style="fill:#1b84e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path950" />
+    </g>
+    <g
+       id="g952"
+       transform="translate(1220,440)">
+      <path
+         d="m 0,0 180,-80 20,55 z"
+         style="fill:none;stroke:#1b84e8;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path954" />
+    </g>
+    <g
+       id="g956"
+       transform="translate(1255,250)">
+      <path
+         d="M 0,0 5,-25 145,110 Z"
+         style="fill:#1a90eb;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path958" />
+    </g>
+    <g
+       id="g960"
+       transform="translate(1255,250)">
+      <path
+         d="M 0,0 5,-25 145,110 Z"
+         style="fill:none;stroke:#1a90eb;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path962" />
+    </g>
+    <g
+       id="g964"
+       transform="translate(1292.0004)">
+      <path
+         d="M 0,0 H 100 L -32,55 Z"
+         style="fill:#4470ca;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path966" />
+    </g>
+    <g
+       id="g968">
+      <g
+         id="g970"
+         clip-path="url(#clipPath974)">
+        <g
+           id="g976"
+           transform="translate(1260,55)">
+          <path
+             d="M 0,0 32,-55 H 132 Z"
+             style="fill:none;stroke:#4470ca;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path978" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g980"
+       transform="translate(1092.9995,1080)">
+      <path
+         d="m 0,0 127.001,-640 -27,640 z"
+         style="fill:#051768;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path982" />
+    </g>
+    <g
+       id="g984">
+      <g
+         id="g986"
+         clip-path="url(#clipPath990)">
+        <g
+           id="g992"
+           transform="translate(1193,1080)">
+          <path
+             d="M 0,0 H -100 L 27,-640 Z"
+             style="fill:none;stroke:#051768;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path994" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g996"
+       transform="translate(1392.0002,1080)">
+      <path
+         d="M 0,0 113,-70 99,0 Z"
+         style="fill:#0a3fca;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path998" />
+    </g>
+    <g
+       id="g1000">
+      <g
+         id="g1002"
+         clip-path="url(#clipPath1006)">
+        <g
+           id="g1008"
+           transform="translate(1491,1080)">
+          <path
+             d="M 0,0 H -99 L 14,-70 Z"
+             style="fill:none;stroke:#0a3fca;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1010" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1012"
+       transform="translate(1260,54.9999)">
+      <path
+         d="M 0,0 132,-55 0,170 Z"
+         style="fill:#608fd8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1014" />
+    </g>
+    <g
+       id="g1016">
+      <g
+         id="g1018"
+         clip-path="url(#clipPath1022)">
+        <g
+           id="g1024"
+           transform="translate(1260,225)">
+          <path
+             d="m 0,0 v -170 l 132,-55 z"
+             style="fill:none;stroke:#608fd8;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1026" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1028"
+       transform="translate(1295.0001,1080)">
+      <path
+         d="M 0,0 210,-70 97,0 Z"
+         style="fill:#093ac1;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1030" />
+    </g>
+    <g
+       id="g1032">
+      <g
+         id="g1034"
+         clip-path="url(#clipPath1038)">
+        <g
+           id="g1040"
+           transform="translate(1392,1080)">
+          <path
+             d="M 0,0 H -97 L 113,-70 Z"
+             style="fill:none;stroke:#093ac1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1042" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1044"
+       transform="translate(1420,415)">
+      <path
+         d="m 0,0 -20,-55 160,5 z"
+         style="fill:#1b80e9;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1046" />
+    </g>
+    <g
+       id="g1048"
+       transform="translate(1420,415)">
+      <path
+         d="m 0,0 -20,-55 160,5 z"
+         style="fill:none;stroke:#1b80e9;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1050" />
+    </g>
+    <g
+       id="g1052"
+       transform="translate(1193.0004,1080)">
+      <path
+         d="M 0,0 27,-640 99,0 Z"
+         style="fill:#051969;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1054" />
+    </g>
+    <g
+       id="g1056">
+      <g
+         id="g1058"
+         clip-path="url(#clipPath1062)">
+        <g
+           id="g1064"
+           transform="translate(1193,1080)">
+          <path
+             d="M 0,0 27,-640 99,0 Z"
+             style="fill:none;stroke:#051969;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1066" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1068"
+       transform="translate(1220,440)">
+      <path
+         d="M 0,0 200,-25 360,220 Z"
+         style="fill:#0f4dcd;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1070" />
+    </g>
+    <g
+       id="g1072"
+       transform="translate(1220,440)">
+      <path
+         d="M 0,0 200,-25 360,220 Z"
+         style="fill:none;stroke:#0f4dcd;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1074" />
+    </g>
+    <g
+       id="g1076"
+       transform="translate(1491.0002,1080)">
+      <path
+         d="M 0,0 14,-70 100,0 Z"
+         style="fill:#0e42d3;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1078" />
+    </g>
+    <g
+       id="g1080">
+      <g
+         id="g1082"
+         clip-path="url(#clipPath1086)">
+        <g
+           id="g1088"
+           transform="translate(1491,1080)">
+          <path
+             d="M 0,0 14,-70 100,0 Z"
+             style="fill:none;stroke:#0e42d3;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1090" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1092"
+       transform="translate(1295.0001,1080)">
+      <path
+         d="M 0,0 285,-420 210,-70 Z"
+         style="fill:#0d2eb8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1094" />
+    </g>
+    <g
+       id="g1096">
+      <g
+         id="g1098"
+         clip-path="url(#clipPath1102)">
+        <g
+           id="g1104"
+           transform="translate(1505,1010)">
+          <path
+             d="M 0,0 -210,70 75,-350 Z"
+             style="fill:none;stroke:#0d2eb8;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1106" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1108"
+       transform="translate(1292.0004,1080)">
+      <path
+         d="m 0,0 -72,-640 360,220 z"
+         style="fill:#071871;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1110" />
+    </g>
+    <g
+       id="g1112">
+      <g
+         id="g1114"
+         clip-path="url(#clipPath1118)">
+        <g
+           id="g1120"
+           transform="translate(1292,1080)">
+          <path
+             d="m 0,0 -72,-640 360,220 z"
+             style="fill:none;stroke:#071871;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1122" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1124"
+       transform="translate(1292.0004,1080)">
+      <path
+         d="M 0,0 288,-420 3,0 Z"
+         style="fill:#0731c2;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1126" />
+    </g>
+    <g
+       id="g1128">
+      <g
+         id="g1130"
+         clip-path="url(#clipPath1134)">
+        <g
+           id="g1136"
+           transform="translate(1295,1080)">
+          <path
+             d="M 0,0 H -3 L 285,-420 Z"
+             style="fill:none;stroke:#0731c2;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1138" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1140"
+       transform="translate(1550,970)">
+      <path
+         d="M 0,0 -45,40 45,-280 Z"
+         style="fill:#173fbf;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1142" />
+    </g>
+    <g
+       id="g1144"
+       transform="translate(1550,970)">
+      <path
+         d="M 0,0 -45,40 45,-280 Z"
+         style="fill:none;stroke:#173fbf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1146" />
+    </g>
+    <g
+       id="g1148"
+       transform="translate(1505,1010)">
+      <path
+         d="m 0,0 75,-350 15,30 z"
+         style="fill:#5365b8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1150" />
+    </g>
+    <g
+       id="g1152"
+       transform="translate(1505,1010)">
+      <path
+         d="m 0,0 75,-350 15,30 z"
+         style="fill:none;stroke:#5365b8;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1154" />
+    </g>
+    <g
+       id="g1156"
+       transform="translate(1491.0002)">
+      <path
+         d="M 0,0 129,250 -91,360 Z"
+         style="fill:#0a5cda;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1158" />
+    </g>
+    <g
+       id="g1160">
+      <g
+         id="g1162"
+         clip-path="url(#clipPath1166)">
+        <g
+           id="g1168"
+           transform="translate(1400,360)">
+          <path
+             d="m 0,0 91,-360 129,250 z"
+             style="fill:none;stroke:#0a5cda;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1170" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1172"
+       transform="translate(1560,365)">
+      <path
+         d="M 0,0 -160,-5 60,-115 Z"
+         style="fill:#1b7ae5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1174" />
+    </g>
+    <g
+       id="g1176"
+       transform="translate(1560,365)">
+      <path
+         d="M 0,0 -160,-5 60,-115 Z"
+         style="fill:none;stroke:#1b7ae5;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1178" />
+    </g>
+    <g
+       id="g1180"
+       transform="translate(1591.0001,1080)">
+      <path
+         d="M -86,-70 -41,-110 0,0 Z"
+         style="fill:#0f3fd0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1182" />
+    </g>
+    <g
+       id="g1184">
+      <g
+         id="g1186"
+         clip-path="url(#clipPath1190)">
+        <g
+           id="g1192"
+           transform="translate(1505,1010)">
+          <path
+             d="M 0,0 45,-40 86,70 Z"
+             style="fill:none;stroke:#0f3fd0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1194" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1196"
+       transform="translate(1392.0002)">
+      <path
+         d="M 0,0 H 99 L 8,360 Z"
+         style="fill:#4188e1;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1198" />
+    </g>
+    <g
+       id="g1200">
+      <g
+         id="g1202"
+         clip-path="url(#clipPath1206)">
+        <g
+           id="g1208"
+           transform="translate(1400,360)">
+          <path
+             d="M 0,0 -8,-360 H 91 Z"
+             style="fill:none;stroke:#4188e1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1210" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1212"
+       transform="translate(1260,225)">
+      <path
+         d="m 0,0 132,-225 8,360 z"
+         style="fill:#67a8e9;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1214" />
+    </g>
+    <g
+       id="g1216">
+      <g
+         id="g1218"
+         clip-path="url(#clipPath1222)">
+        <g
+           id="g1224"
+           transform="translate(1260,225)">
+          <path
+             d="m 0,0 132,-225 8,360 z"
+             style="fill:none;stroke:#67a8e9;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1226" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1228"
+       transform="translate(1491.0002)">
+      <path
+         d="m 0,0 h 100 l 44,80 z"
+         style="fill:#0830a1;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1230" />
+    </g>
+    <g
+       id="g1232">
+      <g
+         id="g1234"
+         clip-path="url(#clipPath1238)">
+        <g
+           id="g1240"
+           transform="translate(1491)">
+          <path
+             d="m 0,0 h 100 l 44,80 z"
+             style="fill:none;stroke:#0830a1;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1242" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1244"
+       transform="translate(1550,970)">
+      <path
+         d="m 0,0 45,-280 40,120 z"
+         style="fill:#7581c2;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1246" />
+    </g>
+    <g
+       id="g1248"
+       transform="translate(1550,970)">
+      <path
+         d="m 0,0 45,-280 40,120 z"
+         style="fill:none;stroke:#7581c2;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1250" />
+    </g>
+    <g
+       id="g1252"
+       transform="translate(1610,925)">
+      <path
+         d="M 0,0 -60,45 25,-115 Z"
+         style="fill:#516dc8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1254" />
+    </g>
+    <g
+       id="g1256"
+       transform="translate(1610,925)">
+      <path
+         d="M 0,0 -60,45 25,-115 Z"
+         style="fill:none;stroke:#516dc8;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1258" />
+    </g>
+    <g
+       id="g1260"
+       transform="translate(1560,365)">
+      <path
+         d="M 0,0 80,-15 90,15 Z"
+         style="fill:#187ae6;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1262" />
+    </g>
+    <g
+       id="g1264"
+       transform="translate(1560,365)">
+      <path
+         d="M 0,0 80,-15 90,15 Z"
+         style="fill:none;stroke:#187ae6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1266" />
+    </g>
+    <g
+       id="g1268"
+       transform="translate(1560,365)">
+      <path
+         d="M 0,0 60,-115 80,-15 Z"
+         style="fill:#1a79e6;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1270" />
+    </g>
+    <g
+       id="g1272"
+       transform="translate(1560,365)">
+      <path
+         d="M 0,0 60,-115 80,-15 Z"
+         style="fill:none;stroke:#1a79e6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1274" />
+    </g>
+    <g
+       id="g1276"
+       transform="translate(1491.0002)">
+      <path
+         d="M 0,0 144,80 129,250 Z"
+         style="fill:#1462d5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1278" />
+    </g>
+    <g
+       id="g1280">
+      <g
+         id="g1282"
+         clip-path="url(#clipPath1286)">
+        <g
+           id="g1288"
+           transform="translate(1620,250)">
+          <path
+             d="m 0,0 -129,-250 144,80 z"
+             style="fill:none;stroke:#1462d5;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1290" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1292"
+       transform="translate(1420,415)">
+      <path
+         d="m 0,0 140,-50 20,295 z"
+         style="fill:#2185ec;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1294" />
+    </g>
+    <g
+       id="g1296"
+       transform="translate(1420,415)">
+      <path
+         d="m 0,0 140,-50 20,295 z"
+         style="fill:none;stroke:#2185ec;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1298" />
+    </g>
+    <g
+       id="g1300"
+       transform="translate(1591.0001)">
+      <path
+         d="M 0,0 H 99 L 44,80 Z"
+         style="fill:#0e3fae;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1302" />
+    </g>
+    <g
+       id="g1304">
+      <g
+         id="g1306"
+         clip-path="url(#clipPath1310)">
+        <g
+           id="g1312"
+           transform="translate(1635,80)">
+          <path
+             d="M 0,0 -44,-80 H 55 Z"
+             style="fill:none;stroke:#0e3fae;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1314" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1316"
+       transform="translate(1635,810)">
+      <path
+         d="m 0,0 -40,-120 95,70 z"
+         style="fill:#4b6fd8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1318" />
+    </g>
+    <g
+       id="g1320"
+       transform="translate(1635,810)">
+      <path
+         d="m 0,0 -40,-120 95,70 z"
+         style="fill:none;stroke:#4b6fd8;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1322" />
+    </g>
+    <g
+       id="g1324"
+       transform="translate(1591.0001,1080)">
+      <path
+         d="m 0,0 -41,-110 60,-45 z"
+         style="fill:#0e3fd0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1326" />
+    </g>
+    <g
+       id="g1328">
+      <g
+         id="g1330"
+         clip-path="url(#clipPath1334)">
+        <g
+           id="g1336"
+           transform="translate(1591,1080)">
+          <path
+             d="m 0,0 -41,-110 60,-45 z"
+             style="fill:none;stroke:#0e3fd0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1338" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1340"
+       transform="translate(1591.0001,1080)">
+      <path
+         d="m 0,0 19,-155 95,130 z"
+         style="fill:#1142cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1342" />
+    </g>
+    <g
+       id="g1344">
+      <g
+         id="g1346"
+         clip-path="url(#clipPath1350)">
+        <g
+           id="g1352"
+           transform="translate(1591,1080)">
+          <path
+             d="m 0,0 19,-155 95,130 z"
+             style="fill:none;stroke:#1142cc;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1354" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1356"
+       transform="translate(1591.0001,1080)">
+      <path
+         d="M 0,0 114,-25 99,0 Z"
+         style="fill:#1548cf;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1358" />
+    </g>
+    <g
+       id="g1360">
+      <g
+         id="g1362"
+         clip-path="url(#clipPath1366)">
+        <g
+           id="g1368"
+           transform="translate(1690,1080)">
+          <path
+             d="M 0,0 H -99 L 15,-25 Z"
+             style="fill:none;stroke:#1548cf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1370" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1372"
+       transform="translate(1620,250)">
+      <path
+         d="M 0,0 15,-170 60,-5 Z"
+         style="fill:#116fe2;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1374" />
+    </g>
+    <g
+       id="g1376"
+       transform="translate(1620,250)">
+      <path
+         d="M 0,0 15,-170 60,-5 Z"
+         style="fill:none;stroke:#116fe2;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1378" />
+    </g>
+    <g
+       id="g1380"
+       transform="translate(1640,350)">
+      <path
+         d="m 0,0 -20,-100 60,-5 z"
+         style="fill:#1877e6;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1382" />
+    </g>
+    <g
+       id="g1384"
+       transform="translate(1640,350)">
+      <path
+         d="m 0,0 -20,-100 60,-5 z"
+         style="fill:none;stroke:#1877e6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1386" />
+    </g>
+    <g
+       id="g1388"
+       transform="translate(1580,660)">
+      <path
+         d="m 0,0 -20,-295 90,15 z"
+         style="fill:#1e7ee6;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1390" />
+    </g>
+    <g
+       id="g1392"
+       transform="translate(1580,660)">
+      <path
+         d="m 0,0 -20,-295 90,15 z"
+         style="fill:none;stroke:#1e7ee6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1394" />
+    </g>
+    <g
+       id="g1396"
+       transform="translate(1680,245)">
+      <path
+         d="M 0,0 -45,-165 55,-55 Z"
+         style="fill:#1265dc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1398" />
+    </g>
+    <g
+       id="g1400"
+       transform="translate(1680,245)">
+      <path
+         d="M 0,0 -45,-165 55,-55 Z"
+         style="fill:none;stroke:#1265dc;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1402" />
+    </g>
+    <g
+       id="g1404"
+       transform="translate(1690.0001,1080)">
+      <path
+         d="M 0,0 15,-25 100,0 Z"
+         style="fill:#135fe0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1406" />
+    </g>
+    <g
+       id="g1408">
+      <g
+         id="g1410"
+         clip-path="url(#clipPath1414)">
+        <g
+           id="g1416"
+           transform="translate(1690,1080)">
+          <path
+             d="M 0,0 15,-25 100,0 Z"
+             style="fill:none;stroke:#135fe0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1418" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1420"
+       transform="translate(1690.0001)">
+      <path
+         d="m 0,0 h 100 l 45,90 z"
+         style="fill:#082379;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1422" />
+    </g>
+    <g
+       id="g1424">
+      <g
+         id="g1426"
+         clip-path="url(#clipPath1430)">
+        <g
+           id="g1432"
+           transform="translate(1690)">
+          <path
+             d="m 0,0 h 100 l 45,90 z"
+             style="fill:none;stroke:#082379;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1434" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1436"
+       transform="translate(1635.0002,80.0001)">
+      <path
+         d="M 0,0 55,-80 200,10 Z"
+         style="fill:#0c369b;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1438" />
+    </g>
+    <g
+       id="g1440">
+      <g
+         id="g1442"
+         clip-path="url(#clipPath1446)">
+        <g
+           id="g1448"
+           transform="translate(1635,80)">
+          <path
+             d="M 0,0 55,-80 200,10 Z"
+             style="fill:none;stroke:#0c369b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1450" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1452"
+       transform="translate(1735,190)">
+      <path
+         d="m 0,0 -100,-110 200,10 z"
+         style="fill:#1053cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1454" />
+    </g>
+    <g
+       id="g1456"
+       transform="translate(1735,190)">
+      <path
+         d="m 0,0 -100,-110 200,10 z"
+         style="fill:none;stroke:#1053cc;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1458" />
+    </g>
+    <g
+       id="g1460"
+       transform="translate(1595,690)">
+      <path
+         d="M 0,0 -15,-30 250,-90 Z"
+         style="fill:#1846cf;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1462" />
+    </g>
+    <g
+       id="g1464"
+       transform="translate(1595,690)">
+      <path
+         d="M 0,0 -15,-30 250,-90 Z"
+         style="fill:none;stroke:#1846cf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1466" />
+    </g>
+    <g
+       id="g1468"
+       transform="translate(1690,760)">
+      <path
+         d="m 0,0 -95,-70 250,-90 z"
+         style="fill:#1640cd;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1470" />
+    </g>
+    <g
+       id="g1472"
+       transform="translate(1690,760)">
+      <path
+         d="m 0,0 -95,-70 250,-90 z"
+         style="fill:none;stroke:#1640cd;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1474" />
+    </g>
+    <g
+       id="g1476"
+       transform="translate(1580,660)">
+      <path
+         d="M 0,0 70,-280 265,-60 Z"
+         style="fill:#165cc5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1478" />
+    </g>
+    <g
+       id="g1480"
+       transform="translate(1580,660)">
+      <path
+         d="M 0,0 70,-280 265,-60 Z"
+         style="fill:none;stroke:#165cc5;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1482" />
+    </g>
+    <g
+       id="g1484"
+       transform="translate(1650,380)">
+      <path
+         d="M 0,0 -10,-30 30,-135 Z"
+         style="fill:#187ae6;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1486" />
+    </g>
+    <g
+       id="g1488"
+       transform="translate(1650,380)">
+      <path
+         d="M 0,0 -10,-30 30,-135 Z"
+         style="fill:none;stroke:#187ae6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1490" />
+    </g>
+    <g
+       id="g1492"
+       transform="translate(1650,380)">
+      <path
+         d="m 0,0 30,-135 215,60 z"
+         style="fill:#1a7ee5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1494" />
+    </g>
+    <g
+       id="g1496"
+       transform="translate(1650,380)">
+      <path
+         d="m 0,0 30,-135 215,60 z"
+         style="fill:none;stroke:#1a7ee5;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1498" />
+    </g>
+    <g
+       id="g1500"
+       transform="translate(1680,245)">
+      <path
+         d="M 0,0 55,-55 215,60 Z"
+         style="fill:#1163da;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1502" />
+    </g>
+    <g
+       id="g1504"
+       transform="translate(1680,245)">
+      <path
+         d="M 0,0 55,-55 215,60 Z"
+         style="fill:none;stroke:#1163da;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1506" />
+    </g>
+    <g
+       id="g1508"
+       transform="translate(1790.0001)">
+      <path
+         d="M 0,0 H 99 L 45,90 Z"
+         style="fill:#08226e;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1510" />
+    </g>
+    <g
+       id="g1512">
+      <g
+         id="g1514"
+         clip-path="url(#clipPath1518)">
+        <g
+           id="g1520"
+           transform="translate(1835,90)">
+          <path
+             d="M 0,0 -45,-90 H 54 Z"
+             style="fill:none;stroke:#08226e;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1522" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1524"
+       transform="translate(1705,1055)">
+      <path
+         d="m 0,0 -95,-130 305,-25 z"
+         style="fill:#123bb8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1526" />
+    </g>
+    <g
+       id="g1528"
+       transform="translate(1705,1055)">
+      <path
+         d="m 0,0 -95,-130 305,-25 z"
+         style="fill:none;stroke:#123bb8;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1530" />
+    </g>
+    <g
+       id="g1532"
+       transform="translate(1610,925)">
+      <path
+         d="m 0,0 25,-115 280,90 z"
+         style="fill:#102eaf;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1534" />
+    </g>
+    <g
+       id="g1536"
+       transform="translate(1610,925)">
+      <path
+         d="m 0,0 25,-115 280,90 z"
+         style="fill:none;stroke:#102eaf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1538" />
+    </g>
+    <g
+       id="g1540"
+       transform="translate(1635,810)">
+      <path
+         d="M 0,0 55,-50 280,90 Z"
+         style="fill:#183bba;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1542" />
+    </g>
+    <g
+       id="g1544"
+       transform="translate(1635,810)">
+      <path
+         d="M 0,0 55,-50 280,90 Z"
+         style="fill:none;stroke:#183bba;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path1546" />
+    </g>
+    <g
+       id="g1548"
+       transform="translate(1790.0001,1080)">
+      <path
+         d="M 0,0 -85,-25 125,-180 Z"
+         style="fill:#1957cf;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1550" />
+    </g>
+    <g
+       id="g1552">
+      <g
+         id="g1554"
+         clip-path="url(#clipPath1558)">
+        <g
+           id="g1560"
+           transform="translate(1790,1080)">
+          <path
+             d="M 0,0 -85,-25 125,-180 Z"
+             style="fill:none;stroke:#1957cf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1562" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1564"
+       transform="translate(1735.0001,189.9999)">
+      <path
+         d="M 0,0 185,-4.999 160,115 Z"
+         style="fill:#1251cb;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1566" />
+    </g>
+    <g
+       id="g1568">
+      <g
+         id="g1570"
+         clip-path="url(#clipPath1574)">
+        <g
+           id="g1576"
+           transform="translate(1895,305)">
+          <path
+             d="m 0,0 -160,-115 185,-5 z"
+             style="fill:none;stroke:#1251cb;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1578" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1580"
+       transform="translate(1835.0001,90)">
+      <path
+         d="m 0,0 85,95 -185,5 z"
+         style="fill:#0e48bc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1582" />
+    </g>
+    <g
+       id="g1584">
+      <g
+         id="g1586"
+         clip-path="url(#clipPath1590)">
+        <g
+           id="g1592"
+           transform="translate(1735,190)">
+          <path
+             d="m 0,0 100,-100 85,95 z"
+             style="fill:none;stroke:#0e48bc;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1594" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1596"
+       transform="translate(1835.0001,90)">
+      <path
+         d="M 0,0 85,-4 V 95 Z"
+         style="fill:#0c369b;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1598" />
+    </g>
+    <g
+       id="g1600">
+      <g
+         id="g1602"
+         clip-path="url(#clipPath1606)">
+        <g
+           id="g1608"
+           transform="translate(1920,185)">
+          <path
+             d="M 0,0 -85,-95 0,-99 Z"
+             style="fill:none;stroke:#0c369b;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1610" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1612"
+       transform="translate(1889.0001)">
+      <path
+         d="m 0,0 31,86 -85,4 z"
+         style="fill:#0a277c;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1614" />
+    </g>
+    <g
+       id="g1616">
+      <g
+         id="g1618"
+         clip-path="url(#clipPath1622)">
+        <g
+           id="g1624"
+           transform="translate(1835,90)">
+          <path
+             d="M 0,0 54,-90 85,-4 Z"
+             style="fill:none;stroke:#0a277c;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1626" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1628"
+       transform="translate(1919.9996,185.0004)">
+      <path
+         d="m 0,0 v 100 l -24.999,20 z"
+         style="fill:#1351c7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1630" />
+    </g>
+    <g
+       id="g1632">
+      <g
+         id="g1634"
+         clip-path="url(#clipPath1638)">
+        <g
+           id="g1640"
+           transform="translate(1895,305)">
+          <path
+             d="M 0,0 25,-120 V -20 Z"
+             style="fill:none;stroke:#1351c7;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1642" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1644"
+       transform="translate(1649.9996,379.9998)">
+      <path
+         d="M 0,0 245.001,-75 270,4.001 Z"
+         style="fill:#1f89e6;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1646" />
+    </g>
+    <g
+       id="g1648">
+      <g
+         id="g1650"
+         clip-path="url(#clipPath1654)">
+        <g
+           id="g1656"
+           transform="translate(1650,380)">
+          <path
+             d="M 0,0 245,-75 270,4 Z"
+             style="fill:none;stroke:#1f89e6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1658" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1660"
+       transform="translate(1895.0004,305.0001)">
+      <path
+         d="M 0,0 24.999,-20 V 79 Z"
+         style="fill:#1868dc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1662" />
+    </g>
+    <g
+       id="g1664">
+      <g
+         id="g1666"
+         clip-path="url(#clipPath1670)">
+        <g
+           id="g1672"
+           transform="translate(1895,305)">
+          <path
+             d="M 0,0 25,-20 V 79 Z"
+             style="fill:none;stroke:#1868dc;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1674" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1676"
+       transform="translate(1649.9996,379.9998)">
+      <path
+         d="M 0,0 270,4.001 V 104 Z"
+         style="fill:#2198ef;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1678" />
+    </g>
+    <g
+       id="g1680">
+      <g
+         id="g1682"
+         clip-path="url(#clipPath1686)">
+        <g
+           id="g1688"
+           transform="translate(1650,380)">
+          <path
+             d="M 0,0 270,4 V 104 Z"
+             style="fill:none;stroke:#2198ef;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1690" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1692"
+       transform="translate(1649.9996,379.9998)">
+      <path
+         d="M 0,0 270,104 195,220.001 Z"
+         style="fill:#176dd3;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1694" />
+    </g>
+    <g
+       id="g1696">
+      <g
+         id="g1698"
+         clip-path="url(#clipPath1702)">
+        <g
+           id="g1704"
+           transform="translate(1845,600)">
+          <path
+             d="M 0,0 -195,-220 75,-116 Z"
+             style="fill:none;stroke:#176dd3;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1706" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1708"
+       transform="translate(1919.9996,484.0002)">
+      <path
+         d="m 0,0 v 99 l -75,17 z"
+         style="fill:#1451d7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1710" />
+    </g>
+    <g
+       id="g1712">
+      <g
+         id="g1714"
+         clip-path="url(#clipPath1718)">
+        <g
+           id="g1720"
+           transform="translate(1845,600)">
+          <path
+             d="m 0,0 75,-116 v 99 z"
+             style="fill:none;stroke:#1451d7;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1722" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1724"
+       transform="translate(1845,600.0003)">
+      <path
+         d="M 0,0 75,-17 60,0 Z"
+         style="fill:#1546d7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1726" />
+    </g>
+    <g
+       id="g1728">
+      <g
+         id="g1730"
+         clip-path="url(#clipPath1734)">
+        <g
+           id="g1736"
+           transform="translate(1905,600)">
+          <path
+             d="M 0,0 H -60 L 15,-17 Z"
+             style="fill:none;stroke:#1546d7;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1738" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1740"
+       transform="translate(1845,600.0003)">
+      <path
+         d="M 0,0 H 60 L 75,83 Z"
+         style="fill:#154add;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1742" />
+    </g>
+    <g
+       id="g1744">
+      <g
+         id="g1746"
+         clip-path="url(#clipPath1750)">
+        <g
+           id="g1752"
+           transform="translate(1845,600)">
+          <path
+             d="M 0,0 H 60 L 75,83 Z"
+             style="fill:none;stroke:#154add;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1754" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1756"
+       transform="translate(1845,600.0003)">
+      <path
+         d="m 0,0 75,83 -230,76.999 z"
+         style="fill:#1645cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1758" />
+    </g>
+    <g
+       id="g1760">
+      <g
+         id="g1762"
+         clip-path="url(#clipPath1766)">
+        <g
+           id="g1768"
+           transform="translate(1690,760)">
+          <path
+             d="m 0,0 155,-160 75,83 z"
+             style="fill:none;stroke:#1645cc;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1770" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1772"
+       transform="translate(1905.0002,600.0003)">
+      <path
+         d="M 0,0 14.999,-17 V 83 Z"
+         style="fill:#276be9;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1774" />
+    </g>
+    <g
+       id="g1776">
+      <g
+         id="g1778"
+         clip-path="url(#clipPath1782)">
+        <g
+           id="g1784"
+           transform="translate(1905,600)">
+          <path
+             d="M 0,0 15,-17 V 83 Z"
+             style="fill:none;stroke:#276be9;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1786" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1788"
+       transform="translate(1690.0001,759.9996)">
+      <path
+         d="M 0,0 230,-77 V 22 Z"
+         style="fill:#2263e2;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1790" />
+    </g>
+    <g
+       id="g1792">
+      <g
+         id="g1794"
+         clip-path="url(#clipPath1798)">
+        <g
+           id="g1800"
+           transform="translate(1690,760)">
+          <path
+             d="M 0,0 230,-77 V 22 Z"
+             style="fill:none;stroke:#2263e2;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1802" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1804"
+       transform="translate(1690.0001,759.9996)">
+      <path
+         d="M 0,0 230,22 V 122 Z"
+         style="fill:#225fdd;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1806" />
+    </g>
+    <g
+       id="g1808">
+      <g
+         id="g1810"
+         clip-path="url(#clipPath1814)">
+        <g
+           id="g1816"
+           transform="translate(1690,760)">
+          <path
+             d="M 0,0 230,22 V 122 Z"
+             style="fill:none;stroke:#225fdd;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1818" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1820"
+       transform="translate(1690.0001,759.9996)">
+      <path
+         d="m 0,0 230,122 -5,18 z"
+         style="fill:#205acf;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1822" />
+    </g>
+    <g
+       id="g1824">
+      <g
+         id="g1826"
+         clip-path="url(#clipPath1830)">
+        <g
+           id="g1832"
+           transform="translate(1915,900)">
+          <path
+             d="M 0,0 -225,-140 5,-18 Z"
+             style="fill:none;stroke:#205acf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1834" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1836"
+       transform="translate(1889.0001)">
+      <path
+         d="M 0,0 H 31 V 86 Z"
+         style="fill:#081c62;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1838" />
+    </g>
+    <g
+       id="g1840">
+      <g
+         id="g1842"
+         clip-path="url(#clipPath1846)">
+        <g
+           id="g1848"
+           transform="translate(1920,86)">
+          <path
+             d="M 0,0 -31,-86 H 0 Z"
+             style="fill:none;stroke:#081c62;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1850" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1852"
+       transform="translate(1790.0001,1080)">
+      <path
+         d="m 0,0 125,-180 5,81 z"
+         style="fill:#2063dc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1854" />
+    </g>
+    <g
+       id="g1856">
+      <g
+         id="g1858"
+         clip-path="url(#clipPath1862)">
+        <g
+           id="g1864"
+           transform="translate(1790,1080)">
+          <path
+             d="m 0,0 125,-180 5,81 z"
+             style="fill:none;stroke:#2063dc;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1866" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1868"
+       transform="translate(1790.0001,1080)">
+      <path
+         d="M 0,0 130,-99 99,0 Z"
+         style="fill:#1a5cdb;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1870" />
+    </g>
+    <g
+       id="g1872">
+      <g
+         id="g1874"
+         clip-path="url(#clipPath1878)">
+        <g
+           id="g1880"
+           transform="translate(1889,1080)">
+          <path
+             d="M 0,0 H -99 L 31,-99 Z"
+             style="fill:none;stroke:#1a5cdb;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1882" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1884"
+       transform="translate(1915.0002,900)">
+      <path
+         d="M 0,0 4.999,-18 V 81 Z"
+         style="fill:#2b7ae7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1886" />
+    </g>
+    <g
+       id="g1888">
+      <g
+         id="g1890"
+         clip-path="url(#clipPath1894)">
+        <g
+           id="g1896"
+           transform="translate(1915,900)">
+          <path
+             d="M 0,0 5,-18 V 81 Z"
+             style="fill:none;stroke:#2b7ae7;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1898" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g1900"
+       transform="translate(1889.0001,1080)">
+      <path
+         d="M 0,0 31,-99 V 0 Z"
+         style="fill:#1a52da;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path1902" />
+    </g>
+    <g
+       id="g1904">
+      <g
+         id="g1906"
+         clip-path="url(#clipPath1910)">
+        <g
+           id="g1912"
+           transform="translate(1920,1080)">
+          <path
+             d="M 0,0 H -31 L 0,-99 Z"
+             style="fill:none;stroke:#1a52da;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path1914" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
